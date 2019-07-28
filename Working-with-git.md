@@ -1,3 +1,6 @@
+# Pull requests
+- [about pull requests](https://help.github.com/en/articles/about-pull-requests#draft-pull-requests)
+- [about merging pull requests](https://help.github.com/en/articles/merging-a-pull-request)
 
 # Branches:
 - [Branches explanation](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
@@ -7,6 +10,7 @@ git checkout myfancybranch
 git push origin myfancybranch  % push changes to github 
 git rebase master  % overwritte everything so myfancybranch has the same state as master
 ```
+- in intellij see bottom right for wich branch you're currently on!
 
 Workflow
 1. Set state of your current branch to state of master:
